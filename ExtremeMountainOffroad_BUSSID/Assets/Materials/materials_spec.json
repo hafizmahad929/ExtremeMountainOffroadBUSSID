@@ -1,0 +1,24 @@
+{
+  "note": "Unity .mat files are binary/YAML-serialized assets tied to a specific Unity version and render pipeline (Built-in / URP), so they cannot be safely hand-authored outside the Unity Editor. This file specifies exactly what materials to create inside Unity so the project matches the mobile-optimization goals of this map.",
+  "recommended_shader_builtin_rp": "Mobile/Diffuse",
+  "recommended_shader_urp": "Universal Render Pipeline/Simple Lit",
+  "materials": [
+    { "name": "mat_dirt_road", "base_color": "#8a6642", "usage": "Terrain layer 0 - main dirt/off-road surface", "notes": "Use a tiling dirt/gravel texture, 512x512 or 1024x1024 max for mobile" },
+    { "name": "mat_rock_cliff", "base_color": "#7a7368", "usage": "Terrain layer 1 (cliffs/steep areas) + cliff_chunk_lowpoly + rock_boulder meshes", "notes": "Rough rock texture, avoid normal maps on low-end target devices" },
+    { "name": "mat_grass_mountain", "base_color": "#5f7a3d", "usage": "Terrain layer 2 - grassy patches near village/valley", "notes": "Keep terrain layer count to 3 max for mobile draw call budget" },
+    { "name": "mat_riverbed_gravel", "base_color": "#6b6459", "usage": "River crossing bed", "notes": "Slightly darker/wetter tint than mat_dirt_road" },
+    { "name": "mat_tree_foliage", "base_color": "#3f6b2f", "usage": "tree_pine_lowpoly cone tiers", "notes": "Flat/unlit or simple-lit, no transparency needed since geometry is solid cones" },
+    { "name": "mat_tree_trunk", "base_color": "#4a3423", "usage": "tree_pine_lowpoly trunk cylinder" },
+    { "name": "mat_hut_wall", "base_color": "#c9a876", "usage": "village_hut_lowpoly walls", "notes": "Simple wood/plaster tone" },
+    { "name": "mat_hut_roof", "base_color": "#5a3a2a", "usage": "village_hut_lowpoly roof" },
+    { "name": "mat_bridge_wood", "base_color": "#6b4a2f", "usage": "bridge_wood_lowpoly" },
+    { "name": "mat_checkpoint_marker", "base_color": "#e0c020", "usage": "checkpoint_arch_lowpoly", "notes": "Bright/high-contrast so checkpoints are visible from a distance; consider Emission for night visibility" }
+  ],
+  "assignment_instructions": [
+    "In Unity: Assets > Create > Material for each entry above, name it exactly as given.",
+    "Set the shader to the recommended one for your render pipeline.",
+    "Set Albedo/Base Color to the hex value given.",
+    "Drag each .obj's imported mesh renderer's material slot to the corresponding material.",
+    "For the Terrain, open the Terrain Layers list and add mat_dirt_road / mat_rock_cliff / mat_grass_mountain as the 3 paint layers, then paint them using the terrain paint tool (or extend BuildMountainTerrain.cs to auto-paint using the same distance-from-road field used in generate_heightmap.py)."
+  ]
+}

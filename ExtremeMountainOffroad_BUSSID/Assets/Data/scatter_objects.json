@@ -1,0 +1,6091 @@
+{
+ "map_name": "Extreme Mountain Offroad",
+ "object_count": 468,
+ "objects": [
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 50.38,
+    "y": 850.3453986526092,
+    "z": 10.0
+   },
+   "rotation_y_deg": 191.9,
+   "scale": 1.18,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "start_plateau"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": -39.24,
+    "y": 849.4815721690125,
+    "z": 40.0
+   },
+   "rotation_y_deg": 187.0,
+   "scale": 1.24,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "start_plateau"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": -43.07,
+    "y": 852.4235802958633,
+    "z": 70.0
+   },
+   "rotation_y_deg": 191.4,
+   "scale": 1.32,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "start_plateau"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": -43.74,
+    "y": 849.1253464291442,
+    "z": 100.0
+   },
+   "rotation_y_deg": 140.5,
+   "scale": 1.01,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "start_plateau"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 31.5,
+    "y": 849.924043626,
+    "z": 100.0
+   },
+   "rotation_y_deg": 325.8,
+   "scale": 1.04,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "start_plateau"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 42.91,
+    "y": 851.2615885921132,
+    "z": 160.0
+   },
+   "rotation_y_deg": 306.5,
+   "scale": 1.16,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "start_plateau"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": -48.3,
+    "y": 849.1362870758675,
+    "z": 220.0
+   },
+   "rotation_y_deg": 224.5,
+   "scale": 1.0,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "start_plateau"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": -51.91,
+    "y": 851.1145943707942,
+    "z": 280.0
+   },
+   "rotation_y_deg": 35.3,
+   "scale": 1.31,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "start_plateau"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 20.18,
+    "y": 851.6672805552228,
+    "z": 280.0
+   },
+   "rotation_y_deg": 82.3,
+   "scale": 0.92,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "start_plateau"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": -33.76,
+    "y": 852.4578984823978,
+    "z": 310.0
+   },
+   "rotation_y_deg": 72.3,
+   "scale": 0.84,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "start_plateau"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 19.57,
+    "y": 851.4772193416275,
+    "z": 310.0
+   },
+   "rotation_y_deg": 189.8,
+   "scale": 1.1,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "start_plateau"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": -48.86,
+    "y": 849.9397672645431,
+    "z": 340.0
+   },
+   "rotation_y_deg": 208.4,
+   "scale": 1.36,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "start_plateau"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 52.38,
+    "y": 851.7420805154572,
+    "z": 340.0
+   },
+   "rotation_y_deg": 42.7,
+   "scale": 0.83,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "start_plateau"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": -37.2,
+    "y": 850.0,
+    "z": 340.0
+   },
+   "rotation_y_deg": 340.7,
+   "scale": 0.88,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "start_plateau"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 17.56,
+    "y": 851.8800418210726,
+    "z": 369.99
+   },
+   "rotation_y_deg": 214.3,
+   "scale": 1.14,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "forest_approach"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": -15.12,
+    "y": 850.2766691257588,
+    "z": 400.07
+   },
+   "rotation_y_deg": 208.5,
+   "scale": 1.19,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "forest_approach"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 33.46,
+    "y": 851.2271810903899,
+    "z": 399.85
+   },
+   "rotation_y_deg": 228.3,
+   "scale": 1.3,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "forest_approach"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": -32.12,
+    "y": 852.7828998519087,
+    "z": 430.34
+   },
+   "rotation_y_deg": 317.7,
+   "scale": 0.9,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "forest_approach"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 45.14,
+    "y": 852.5050601418985,
+    "z": 429.53
+   },
+   "rotation_y_deg": 42.9,
+   "scale": 1.2,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "forest_approach"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": -53.3,
+    "y": 852.7638184028738,
+    "z": 461.05
+   },
+   "rotation_y_deg": 199.6,
+   "scale": 1.13,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "forest_approach"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 28.33,
+    "y": 854.0941457854951,
+    "z": 459.46
+   },
+   "rotation_y_deg": 239.8,
+   "scale": 0.89,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "forest_approach"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 54.69,
+    "y": 853.2995174407013,
+    "z": 488.34
+   },
+   "rotation_y_deg": 310.1,
+   "scale": 0.98,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "forest_approach"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": -30.48,
+    "y": 855.5523497316954,
+    "z": 521.43
+   },
+   "rotation_y_deg": 220.8,
+   "scale": 0.9,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "forest_approach"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 31.67,
+    "y": 855.1,
+    "z": 518.67
+   },
+   "rotation_y_deg": 181.9,
+   "scale": 0.75,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "forest_approach"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": -29.96,
+    "y": 857.9522058354215,
+    "z": 582.63
+   },
+   "rotation_y_deg": 205.1,
+   "scale": 0.86,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "forest_approach"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 44.62,
+    "y": 858.5424671053645,
+    "z": 576.9
+   },
+   "rotation_y_deg": 201.2,
+   "scale": 1.26,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "forest_approach"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": -27.01,
+    "y": 858.1312797956582,
+    "z": 613.14
+   },
+   "rotation_y_deg": 298.7,
+   "scale": 1.35,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "forest_approach"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 53.95,
+    "y": 860.3450977807339,
+    "z": 605.45
+   },
+   "rotation_y_deg": 212.9,
+   "scale": 1.07,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "forest_approach"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 41.46,
+    "y": 857.8,
+    "z": 606.64
+   },
+   "rotation_y_deg": 180.5,
+   "scale": 0.97,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "forest_approach"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 57.92,
+    "y": 859.7786212413663,
+    "z": 634.39
+   },
+   "rotation_y_deg": 345.6,
+   "scale": 1.21,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "forest_approach"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": -5.59,
+    "y": 858.7,
+    "z": 641.55
+   },
+   "rotation_y_deg": 94.6,
+   "scale": 1.43,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "forest_approach"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": -20.25,
+    "y": 862.3384483151434,
+    "z": 674.05
+   },
+   "rotation_y_deg": 181.9,
+   "scale": 1.08,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "forest_approach"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 39.44,
+    "y": 860.4332241308122,
+    "z": 666.22
+   },
+   "rotation_y_deg": 343.5,
+   "scale": 1.38,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "forest_approach"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 4.54,
+    "y": 861.9011921151578,
+    "z": 701.32
+   },
+   "rotation_y_deg": 272.1,
+   "scale": 1.34,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "forest_approach"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 58.33,
+    "y": 859.8586211054496,
+    "z": 693.32
+   },
+   "rotation_y_deg": 273.0,
+   "scale": 0.95,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "forest_approach"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": -10.57,
+    "y": 864.1373573507371,
+    "z": 734.47
+   },
+   "rotation_y_deg": 60.4,
+   "scale": 1.23,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "forest_approach"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 11.47,
+    "y": 861.4,
+    "z": 730.83
+   },
+   "rotation_y_deg": 46.9,
+   "scale": 1.22,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "forest_approach"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 60.55,
+    "y": 865.7376213350866,
+    "z": 782.81
+   },
+   "rotation_y_deg": 247.2,
+   "scale": 1.39,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "forest_approach"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 84.69,
+    "y": 862.6904023327793,
+    "z": 808.24
+   },
+   "rotation_y_deg": 137.5,
+   "scale": 1.14,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "forest_approach"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 56.97,
+    "y": 864.1,
+    "z": 813.89
+   },
+   "rotation_y_deg": 253.0,
+   "scale": 1.79,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "forest_approach"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 69.89,
+    "y": 863.612194209331,
+    "z": 841.68
+   },
+   "rotation_y_deg": 354.2,
+   "scale": 1.12,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "forest_approach"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 28.97,
+    "y": 865.0,
+    "z": 850.36
+   },
+   "rotation_y_deg": 166.0,
+   "scale": 1.07,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "forest_approach"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 37.0,
+    "y": 870.2383255275349,
+    "z": 940.84
+   },
+   "rotation_y_deg": 181.1,
+   "scale": 1.02,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "forest_approach"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 100.02,
+    "y": 870.5767371728365,
+    "z": 927.07
+   },
+   "rotation_y_deg": 70.9,
+   "scale": 1.06,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "forest_approach"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 97.34,
+    "y": 870.0597451527684,
+    "z": 958.47
+   },
+   "rotation_y_deg": 255.1,
+   "scale": 0.85,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "forest_approach"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 124.88,
+    "y": 871.8509647325258,
+    "z": 1014.61
+   },
+   "rotation_y_deg": 175.8,
+   "scale": 1.15,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "forest_approach"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 47.65,
+    "y": 871.1899671019468,
+    "z": 1059.9
+   },
+   "rotation_y_deg": 90.2,
+   "scale": 0.82,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "forest_approach"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 135.87,
+    "y": 870.9747093912702,
+    "z": 1043.58
+   },
+   "rotation_y_deg": 54.3,
+   "scale": 1.01,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "forest_approach"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 43.8,
+    "y": 874.3300487894061,
+    "z": 1090.37
+   },
+   "rotation_y_deg": 354.3,
+   "scale": 0.86,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "forest_approach"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 119.85,
+    "y": 870.9419002641431,
+    "z": 1077.41
+   },
+   "rotation_y_deg": 245.0,
+   "scale": 0.88,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "forest_approach"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 127.44,
+    "y": 872.2,
+    "z": 1076.12
+   },
+   "rotation_y_deg": 44.9,
+   "scale": 1.97,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "forest_approach"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 59.1,
+    "y": 875.3321781339566,
+    "z": 1117.54
+   },
+   "rotation_y_deg": 257.4,
+   "scale": 1.26,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "forest_approach"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 147.92,
+    "y": 873.8884026950449,
+    "z": 1103.83
+   },
+   "rotation_y_deg": 178.3,
+   "scale": 1.04,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "forest_approach"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 62.3,
+    "y": 874.5198538212504,
+    "z": 1146.67
+   },
+   "rotation_y_deg": 344.5,
+   "scale": 1.34,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "forest_approach"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 149.78,
+    "y": 878.16984864521,
+    "z": 1196.6
+   },
+   "rotation_y_deg": 231.5,
+   "scale": 1.23,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "forest_approach"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 163.47,
+    "y": 879.2528817562205,
+    "z": 1226.24
+   },
+   "rotation_y_deg": 59.0,
+   "scale": 0.89,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "forest_approach"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 96.4,
+    "y": 876.7,
+    "z": 1231.82
+   },
+   "rotation_y_deg": 120.3,
+   "scale": 2.16,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "forest_approach"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 70.8,
+    "y": 876.7983152281062,
+    "z": 1263.27
+   },
+   "rotation_y_deg": 90.1,
+   "scale": 1.34,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "forest_approach"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 143.36,
+    "y": 877.6,
+    "z": 1258.47
+   },
+   "rotation_y_deg": 129.7,
+   "scale": 1.85,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "forest_approach"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 73.33,
+    "y": 878.9490925744469,
+    "z": 1292.46
+   },
+   "rotation_y_deg": 281.7,
+   "scale": 1.21,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "forest_approach"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 167.9,
+    "y": 878.1986469735215,
+    "z": 1287.68
+   },
+   "rotation_y_deg": 165.8,
+   "scale": 1.34,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "forest_approach"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 102.91,
+    "y": 881.4053107369709,
+    "z": 1320.76
+   },
+   "rotation_y_deg": 28.9,
+   "scale": 1.23,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "forest_approach"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 164.69,
+    "y": 881.9325918808117,
+    "z": 1318.54
+   },
+   "rotation_y_deg": 226.6,
+   "scale": 0.93,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "forest_approach"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 85.46,
+    "y": 881.4277637634422,
+    "z": 1380.62
+   },
+   "rotation_y_deg": 296.5,
+   "scale": 1.33,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "forest_approach"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 164.07,
+    "y": 880.7911093624288,
+    "z": 1379.56
+   },
+   "rotation_y_deg": 55.9,
+   "scale": 0.81,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "forest_approach"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 101.19,
+    "y": 904.4617114019894,
+    "z": 1561.46
+   },
+   "rotation_y_deg": 227.1,
+   "scale": 1.02,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "first_climb"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 144.88,
+    "y": 904.6623439823464,
+    "z": 1558.98
+   },
+   "rotation_y_deg": 290.6,
+   "scale": 0.86,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "first_climb"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 99.27,
+    "y": 933.1595006872892,
+    "z": 1746.33
+   },
+   "rotation_y_deg": 183.4,
+   "scale": 1.25,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "first_climb"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 171.28,
+    "y": 933.412328349298,
+    "z": 1734.73
+   },
+   "rotation_y_deg": 83.0,
+   "scale": 1.14,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "first_climb"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 142.14,
+    "y": 963.2557241802984,
+    "z": 1985.84
+   },
+   "rotation_y_deg": 107.9,
+   "scale": 1.1,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "first_climb"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 211.56,
+    "y": 963.4487134640945,
+    "z": 1969.81
+   },
+   "rotation_y_deg": 213.2,
+   "scale": 1.1,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "first_climb"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 187.8,
+    "y": 975.3166782476543,
+    "z": 2036.65
+   },
+   "rotation_y_deg": 112.1,
+   "scale": 1.32,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "first_climb"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 249.57,
+    "y": 973.2139132570355,
+    "z": 2023.08
+   },
+   "rotation_y_deg": 158.6,
+   "scale": 1.26,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "first_climb"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 178.5,
+    "y": 983.2074097462327,
+    "z": 2099.19
+   },
+   "rotation_y_deg": 213.4,
+   "scale": 1.18,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "first_climb"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 198.02,
+    "y": 986.8623380382481,
+    "z": 2125.53
+   },
+   "rotation_y_deg": 308.2,
+   "scale": 1.32,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "first_climb"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 257.78,
+    "y": 985.7468708135435,
+    "z": 2114.59
+   },
+   "rotation_y_deg": 109.8,
+   "scale": 1.33,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "first_climb"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 277.38,
+    "y": 994.010202681036,
+    "z": 2173.39
+   },
+   "rotation_y_deg": 146.5,
+   "scale": 1.12,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "first_climb"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 191.49,
+    "y": 996.762198079249,
+    "z": 2215.72
+   },
+   "rotation_y_deg": 242.4,
+   "scale": 1.28,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "first_climb"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 291.12,
+    "y": 998.576897382403,
+    "z": 2202.61
+   },
+   "rotation_y_deg": 143.1,
+   "scale": 1.32,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "first_climb"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 226.24,
+    "y": 1001.5136748699421,
+    "z": 2241.09
+   },
+   "rotation_y_deg": 108.0,
+   "scale": 0.87,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "first_climb"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 281.61,
+    "y": 1002.6366122009712,
+    "z": 2234.83
+   },
+   "rotation_y_deg": 324.2,
+   "scale": 0.83,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "first_climb"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 292.69,
+    "y": 1005.5797871025171,
+    "z": 2264.58
+   },
+   "rotation_y_deg": 206.8,
+   "scale": 0.85,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "first_climb"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 199.47,
+    "y": 1009.5807269941901,
+    "z": 2302.76
+   },
+   "rotation_y_deg": 19.6,
+   "scale": 1.28,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "first_climb"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 279.59,
+    "y": 1010.7636565318056,
+    "z": 2296.49
+   },
+   "rotation_y_deg": 29.0,
+   "scale": 0.99,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "first_climb"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 225.89,
+    "y": 1018.7,
+    "z": 2360.05
+   },
+   "rotation_y_deg": 179.0,
+   "scale": 0.97,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "first_climb"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 275.06,
+    "y": 1022.9,
+    "z": 2388.01
+   },
+   "rotation_y_deg": 138.4,
+   "scale": 0.89,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "first_climb"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 226.09,
+    "y": 1035.5,
+    "z": 2479.13
+   },
+   "rotation_y_deg": 48.7,
+   "scale": 1.75,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "first_climb"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 267.84,
+    "y": 1043.9,
+    "z": 2538.58
+   },
+   "rotation_y_deg": 314.1,
+   "scale": 1.43,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "first_climb"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 224.57,
+    "y": 1055.2316786469285,
+    "z": 2629.87
+   },
+   "rotation_y_deg": 278.7,
+   "scale": 1.28,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "first_climb"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 309.34,
+    "y": 1058.4442695203843,
+    "z": 2626.95
+   },
+   "rotation_y_deg": 193.8,
+   "scale": 0.95,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "first_climb"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 299.31,
+    "y": 1060.7,
+    "z": 2656.82
+   },
+   "rotation_y_deg": 11.9,
+   "scale": 1.01,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "first_climb"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 234.99,
+    "y": 1063.9,
+    "z": 2690.07
+   },
+   "rotation_y_deg": 4.6,
+   "scale": 1.36,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "cliffside_ledge"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 243.02,
+    "y": 1067.5,
+    "z": 2780.15
+   },
+   "rotation_y_deg": 3.3,
+   "scale": 1.17,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "cliffside_ledge"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 284.24,
+    "y": 1068.7,
+    "z": 2807.15
+   },
+   "rotation_y_deg": 72.6,
+   "scale": 0.94,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "cliffside_ledge"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 286.46,
+    "y": 1070.4010109515286,
+    "z": 2836.89
+   },
+   "rotation_y_deg": 323.0,
+   "scale": 1.16,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "cliffside_ledge"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 252.19,
+    "y": 1071.1,
+    "z": 2870.56
+   },
+   "rotation_y_deg": -1.2,
+   "scale": 1.05,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "cliffside_ledge"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 224.97,
+    "y": 1075.1229196622476,
+    "z": 2904.59
+   },
+   "rotation_y_deg": 96.7,
+   "scale": 1.36,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "cliffside_ledge"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 327.08,
+    "y": 1071.7949463060686,
+    "z": 2891.78
+   },
+   "rotation_y_deg": 270.9,
+   "scale": 0.8,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "cliffside_ledge"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 247.94,
+    "y": 1072.3,
+    "z": 2901.71
+   },
+   "rotation_y_deg": 86.9,
+   "scale": 1.01,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "cliffside_ledge"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 339.31,
+    "y": 1075.884587683869,
+    "z": 2948.81
+   },
+   "rotation_y_deg": 297.0,
+   "scale": 1.15,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "cliffside_ledge"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 302.47,
+    "y": 1074.7,
+    "z": 2954.76
+   },
+   "rotation_y_deg": 348.3,
+   "scale": 2.0,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "cliffside_ledge"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 259.7,
+    "y": 1074.7,
+    "z": 2961.66
+   },
+   "rotation_y_deg": 7.0,
+   "scale": 0.95,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "cliffside_ledge"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 276.73,
+    "y": 1078.3,
+    "z": 3051.47
+   },
+   "rotation_y_deg": 20.8,
+   "scale": 1.12,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "cliffside_ledge"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 298.66,
+    "y": 1080.7,
+    "z": 3108.65
+   },
+   "rotation_y_deg": 124.4,
+   "scale": 0.69,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "cliffside_ledge"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 286.4,
+    "y": 1082.5607438887448,
+    "z": 3143.02
+   },
+   "rotation_y_deg": 3.9,
+   "scale": 0.85,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "cliffside_ledge"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 366.03,
+    "y": 1083.3615590339468,
+    "z": 3122.51
+   },
+   "rotation_y_deg": 186.7,
+   "scale": 1.2,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "cliffside_ledge"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 290.83,
+    "y": 1081.9,
+    "z": 3141.88
+   },
+   "rotation_y_deg": 263.7,
+   "scale": 0.77,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "cliffside_ledge"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 301.92,
+    "y": 1081.9,
+    "z": 3139.02
+   },
+   "rotation_y_deg": 16.0,
+   "scale": 1.03,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "cliffside_ledge"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 362.23,
+    "y": 1085.6157954209605,
+    "z": 3154.2
+   },
+   "rotation_y_deg": 236.9,
+   "scale": 1.13,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "cliffside_ledge"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 348.39,
+    "y": 1083.1,
+    "z": 3157.89
+   },
+   "rotation_y_deg": 245.0,
+   "scale": 0.75,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "cliffside_ledge"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 307.44,
+    "y": 1083.2967416373606,
+    "z": 3200.03
+   },
+   "rotation_y_deg": 61.3,
+   "scale": 1.2,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "cliffside_ledge"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 388.52,
+    "y": 1083.659950813365,
+    "z": 3177.94
+   },
+   "rotation_y_deg": 15.1,
+   "scale": 1.34,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "cliffside_ledge"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 327.46,
+    "y": 1085.5,
+    "z": 3225.75
+   },
+   "rotation_y_deg": 20.5,
+   "scale": 1.17,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "cliffside_ledge"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 385.51,
+    "y": 1086.7,
+    "z": 3240.82
+   },
+   "rotation_y_deg": 232.6,
+   "scale": 1.65,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "cliffside_ledge"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 382.47,
+    "y": 1090.5130331756366,
+    "z": 3272.87
+   },
+   "rotation_y_deg": 186.1,
+   "scale": 1.4,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "cliffside_ledge"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 391.0,
+    "y": 1087.9,
+    "z": 3270.54
+   },
+   "rotation_y_deg": 88.1,
+   "scale": 0.85,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "cliffside_ledge"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 408.29,
+    "y": 1089.1,
+    "z": 3297.13
+   },
+   "rotation_y_deg": 345.3,
+   "scale": 0.78,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "cliffside_ledge"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 349.6,
+    "y": 1089.1,
+    "z": 3312.8
+   },
+   "rotation_y_deg": 24.6,
+   "scale": 1.34,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "cliffside_ledge"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 439.08,
+    "y": 1092.6967324008579,
+    "z": 3383.68
+   },
+   "rotation_y_deg": 303.4,
+   "scale": 1.06,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "cliffside_ledge"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 366.07,
+    "y": 1092.7,
+    "z": 3400.58
+   },
+   "rotation_y_deg": 11.7,
+   "scale": 1.33,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "cliffside_ledge"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 427.07,
+    "y": 1097.3,
+    "z": 3475.7
+   },
+   "rotation_y_deg": 303.0,
+   "scale": 1.19,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "hairpin_stack_1"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 392.95,
+    "y": 1097.3,
+    "z": 3490.95
+   },
+   "rotation_y_deg": 29.0,
+   "scale": 1.03,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "hairpin_stack_1"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 480.31,
+    "y": 1102.7,
+    "z": 3501.66
+   },
+   "rotation_y_deg": 126.3,
+   "scale": 1.0,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "hairpin_stack_1"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 441.1,
+    "y": 1105.4,
+    "z": 3457.29
+   },
+   "rotation_y_deg": 141.1,
+   "scale": 0.84,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "hairpin_stack_1"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 494.18,
+    "y": 1105.4,
+    "z": 3462.06
+   },
+   "rotation_y_deg": 169.8,
+   "scale": 1.4,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "hairpin_stack_1"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 460.41,
+    "y": 1113.5,
+    "z": 3368.66
+   },
+   "rotation_y_deg": 130.5,
+   "scale": 0.94,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "hairpin_stack_1"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 501.86,
+    "y": 1113.5,
+    "z": 3372.39
+   },
+   "rotation_y_deg": 183.9,
+   "scale": 1.53,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "hairpin_stack_1"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 498.71,
+    "y": 1120.275352248589,
+    "z": 3311.86
+   },
+   "rotation_y_deg": 301.1,
+   "scale": 1.25,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "hairpin_stack_1"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 452.09,
+    "y": 1118.0755701114351,
+    "z": 3307.68
+   },
+   "rotation_y_deg": 215.0,
+   "scale": 0.82,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "hairpin_stack_1"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 462.18,
+    "y": 1121.6,
+    "z": 3264.45
+   },
+   "rotation_y_deg": 239.0,
+   "scale": 0.94,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "hairpin_stack_1"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 509.08,
+    "y": 1121.6,
+    "z": 3295.34
+   },
+   "rotation_y_deg": 138.6,
+   "scale": 1.03,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "hairpin_stack_1"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 507.4,
+    "y": 1124.1909051726716,
+    "z": 3309.75
+   },
+   "rotation_y_deg": 38.3,
+   "scale": 1.36,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "hairpin_stack_1"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 519.76,
+    "y": 1125.8732835495887,
+    "z": 3228.89
+   },
+   "rotation_y_deg": 226.5,
+   "scale": 1.18,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "hairpin_stack_1"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 508.94,
+    "y": 1124.3,
+    "z": 3299.67
+   },
+   "rotation_y_deg": 105.7,
+   "scale": 0.75,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "hairpin_stack_1"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 504.89,
+    "y": 1127.784720830196,
+    "z": 3301.51
+   },
+   "rotation_y_deg": 279.9,
+   "scale": 0.94,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "hairpin_stack_1"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 550.79,
+    "y": 1126.8531912545416,
+    "z": 3281.0
+   },
+   "rotation_y_deg": 217.9,
+   "scale": 1.15,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "hairpin_stack_1"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 517.09,
+    "y": 1127.0,
+    "z": 3296.06
+   },
+   "rotation_y_deg": 244.9,
+   "scale": 1.62,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "hairpin_stack_1"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 517.75,
+    "y": 1129.7,
+    "z": 3321.8
+   },
+   "rotation_y_deg": 241.3,
+   "scale": 2.14,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "hairpin_stack_1"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 517.74,
+    "y": 1129.7,
+    "z": 3321.8
+   },
+   "rotation_y_deg": 1.9,
+   "scale": 1.18,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "hairpin_stack_1"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 587.18,
+    "y": 1132.4,
+    "z": 3338.77
+   },
+   "rotation_y_deg": 155.7,
+   "scale": 1.56,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "hairpin_stack_1"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 592.94,
+    "y": 1137.1871742291114,
+    "z": 3368.22
+   },
+   "rotation_y_deg": 238.4,
+   "scale": 1.32,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "hairpin_stack_1"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 516.03,
+    "y": 1135.1,
+    "z": 3383.28
+   },
+   "rotation_y_deg": 165.0,
+   "scale": 1.49,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "hairpin_stack_1"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 537.39,
+    "y": 1137.8,
+    "z": 3409.66
+   },
+   "rotation_y_deg": 6.3,
+   "scale": 0.93,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "hairpin_stack_1"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 593.84,
+    "y": 1140.5,
+    "z": 3429.19
+   },
+   "rotation_y_deg": 256.6,
+   "scale": 0.6,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "hairpin_stack_1"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 594.24,
+    "y": 1145.9,
+    "z": 3476.6
+   },
+   "rotation_y_deg": 201.5,
+   "scale": 1.08,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "hairpin_stack_1"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 572.96,
+    "y": 1145.9,
+    "z": 3511.94
+   },
+   "rotation_y_deg": 60.9,
+   "scale": 1.17,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "hairpin_stack_1"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 645.62,
+    "y": 1149.8686566819938,
+    "z": 3527.99
+   },
+   "rotation_y_deg": 331.1,
+   "scale": 0.83,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "hairpin_stack_1"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 633.67,
+    "y": 1148.6,
+    "z": 3512.13
+   },
+   "rotation_y_deg": 34.7,
+   "scale": 1.36,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "hairpin_stack_1"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 604.64,
+    "y": 1154.0780929161965,
+    "z": 3457.77
+   },
+   "rotation_y_deg": 72.3,
+   "scale": 1.19,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "hairpin_stack_1"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 642.91,
+    "y": 1154.0,
+    "z": 3432.46
+   },
+   "rotation_y_deg": 27.1,
+   "scale": 1.29,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "hairpin_stack_1"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 655.48,
+    "y": 1154.0,
+    "z": 3433.59
+   },
+   "rotation_y_deg": 170.0,
+   "scale": 1.02,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "hairpin_stack_1"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 660.72,
+    "y": 1156.7,
+    "z": 3403.93
+   },
+   "rotation_y_deg": 149.0,
+   "scale": 2.11,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "hairpin_stack_1"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 685.34,
+    "y": 1159.369373326252,
+    "z": 3376.03
+   },
+   "rotation_y_deg": 122.5,
+   "scale": 1.08,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "hairpin_stack_1"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 594.74,
+    "y": 1159.6131824085207,
+    "z": 3367.89
+   },
+   "rotation_y_deg": 348.6,
+   "scale": 0.94,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "hairpin_stack_1"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 618.17,
+    "y": 1159.4,
+    "z": 3369.99
+   },
+   "rotation_y_deg": 17.8,
+   "scale": 2.0,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "hairpin_stack_1"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 659.47,
+    "y": 1162.1,
+    "z": 3343.58
+   },
+   "rotation_y_deg": 183.1,
+   "scale": 0.92,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "hairpin_stack_1"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 669.31,
+    "y": 1164.8,
+    "z": 3314.34
+   },
+   "rotation_y_deg": 1.9,
+   "scale": 1.86,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "hairpin_stack_1"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 613.43,
+    "y": 1167.5,
+    "z": 3271.7
+   },
+   "rotation_y_deg": 203.4,
+   "scale": 1.46,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "hairpin_stack_1"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 671.06,
+    "y": 1170.2,
+    "z": 3283.94
+   },
+   "rotation_y_deg": 112.6,
+   "scale": 0.98,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "hairpin_stack_1"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 746.17,
+    "y": 1178.3,
+    "z": 3320.7
+   },
+   "rotation_y_deg": 159.9,
+   "scale": 1.91,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "hairpin_stack_1"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 682.5,
+    "y": 1178.3,
+    "z": 3333.16
+   },
+   "rotation_y_deg": 20.8,
+   "scale": 0.97,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "hairpin_stack_1"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 757.19,
+    "y": 1181.723426856285,
+    "z": 3349.11
+   },
+   "rotation_y_deg": 139.8,
+   "scale": 1.36,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "hairpin_stack_1"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 742.23,
+    "y": 1181.0,
+    "z": 3352.04
+   },
+   "rotation_y_deg": 66.8,
+   "scale": 1.55,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "hairpin_stack_1"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 685.13,
+    "y": 1183.7,
+    "z": 3393.8
+   },
+   "rotation_y_deg": 297.5,
+   "scale": 2.16,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "hairpin_stack_1"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 737.16,
+    "y": 1186.4,
+    "z": 3414.18
+   },
+   "rotation_y_deg": 202.9,
+   "scale": 1.47,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "hairpin_stack_1"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 698.25,
+    "y": 1186.4,
+    "z": 3421.79
+   },
+   "rotation_y_deg": 17.1,
+   "scale": 1.21,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "hairpin_stack_1"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 703.56,
+    "y": 1189.1,
+    "z": 3451.32
+   },
+   "rotation_y_deg": 229.0,
+   "scale": 0.93,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "hairpin_stack_1"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 726.47,
+    "y": 1194.2046138702628,
+    "z": 3485.71
+   },
+   "rotation_y_deg": 194.4,
+   "scale": 1.31,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "hairpin_stack_1"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 756.74,
+    "y": 1191.5200990043013,
+    "z": 3460.89
+   },
+   "rotation_y_deg": 52.1,
+   "scale": 1.22,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "hairpin_stack_1"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 716.68,
+    "y": 1191.8,
+    "z": 3493.74
+   },
+   "rotation_y_deg": 255.5,
+   "scale": 0.9,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "hairpin_stack_1"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 774.21,
+    "y": 1194.5,
+    "z": 3508.77
+   },
+   "rotation_y_deg": 103.0,
+   "scale": 1.02,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "hairpin_stack_1"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 800.66,
+    "y": 1197.2,
+    "z": 3466.95
+   },
+   "rotation_y_deg": 107.6,
+   "scale": 1.88,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "hairpin_stack_1"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 825.86,
+    "y": 1202.6,
+    "z": 3405.91
+   },
+   "rotation_y_deg": 9.5,
+   "scale": 1.6,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "hairpin_stack_1"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 815.34,
+    "y": 1202.6,
+    "z": 3404.97
+   },
+   "rotation_y_deg": 171.1,
+   "scale": 1.45,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "hairpin_stack_1"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 830.53,
+    "y": 1208.0,
+    "z": 3346.09
+   },
+   "rotation_y_deg": 166.8,
+   "scale": 0.88,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "hairpin_stack_1"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 761.54,
+    "y": 1210.43931907115,
+    "z": 3309.83
+   },
+   "rotation_y_deg": 278.6,
+   "scale": 0.9,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 764.4,
+    "y": 1208.3,
+    "z": 3310.09
+   },
+   "rotation_y_deg": 48.1,
+   "scale": 0.68,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 824.83,
+    "y": 1208.3,
+    "z": 3315.43
+   },
+   "rotation_y_deg": 184.4,
+   "scale": 1.1,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 846.41,
+    "y": 1208.4498459349995,
+    "z": 3287.02
+   },
+   "rotation_y_deg": 89.3,
+   "scale": 1.07,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 750.18,
+    "y": 1208.9389960534602,
+    "z": 3278.96
+   },
+   "rotation_y_deg": 106.8,
+   "scale": 1.27,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 772.03,
+    "y": 1208.6,
+    "z": 3280.79
+   },
+   "rotation_y_deg": 181.4,
+   "scale": 0.9,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 859.12,
+    "y": 1207.593697590027,
+    "z": 3257.62
+   },
+   "rotation_y_deg": 57.7,
+   "scale": 0.96,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 765.11,
+    "y": 1209.338772428047,
+    "z": 3250.41
+   },
+   "rotation_y_deg": 345.7,
+   "scale": 1.16,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 852.73,
+    "y": 1210.4728660167025,
+    "z": 3226.6
+   },
+   "rotation_y_deg": 289.3,
+   "scale": 0.87,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 778.83,
+    "y": 1208.3715989812458,
+    "z": 3221.68
+   },
+   "rotation_y_deg": 346.3,
+   "scale": 1.08,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 830.68,
+    "y": 1209.2,
+    "z": 3225.13
+   },
+   "rotation_y_deg": 181.1,
+   "scale": 1.44,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 847.69,
+    "y": 1210.4901032416494,
+    "z": 3195.74
+   },
+   "rotation_y_deg": 294.1,
+   "scale": 1.13,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 763.19,
+    "y": 1211.5114129656542,
+    "z": 3191.17
+   },
+   "rotation_y_deg": 285.6,
+   "scale": 1.1,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 832.82,
+    "y": 1210.1,
+    "z": 3134.27
+   },
+   "rotation_y_deg": 280.3,
+   "scale": 1.68,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 836.24,
+    "y": 1210.1,
+    "z": 3134.35
+   },
+   "rotation_y_deg": 171.6,
+   "scale": 1.05,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 827.85,
+    "y": 1213.0230531748284,
+    "z": 3103.91
+   },
+   "rotation_y_deg": 206.6,
+   "scale": 0.98,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 794.79,
+    "y": 1212.875261365403,
+    "z": 3103.68
+   },
+   "rotation_y_deg": 75.9,
+   "scale": 1.19,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 849.6,
+    "y": 1211.898877425145,
+    "z": 3042.77
+   },
+   "rotation_y_deg": 345.4,
+   "scale": 1.34,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 778.72,
+    "y": 1212.355157790205,
+    "z": 3044.79
+   },
+   "rotation_y_deg": 300.4,
+   "scale": 1.2,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 775.39,
+    "y": 1211.0,
+    "z": 3044.89
+   },
+   "rotation_y_deg": 126.6,
+   "scale": 2.07,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 835.92,
+    "y": 1211.0,
+    "z": 3043.16
+   },
+   "rotation_y_deg": -171.5,
+   "scale": 1.4,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 790.07,
+    "y": 1211.3,
+    "z": 3014.85
+   },
+   "rotation_y_deg": 163.3,
+   "scale": 0.67,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 836.1,
+    "y": 1212.9199409111704,
+    "z": 2982.26
+   },
+   "rotation_y_deg": 147.0,
+   "scale": 1.13,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 779.55,
+    "y": 1213.8675483388258,
+    "z": 2985.83
+   },
+   "rotation_y_deg": 253.8,
+   "scale": 1.28,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 850.47,
+    "y": 1212.6138909249153,
+    "z": 2950.62
+   },
+   "rotation_y_deg": 201.2,
+   "scale": 1.18,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 791.53,
+    "y": 1212.8158499058848,
+    "z": 2955.29
+   },
+   "rotation_y_deg": 206.7,
+   "scale": 0.98,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 830.12,
+    "y": 1211.9,
+    "z": 2952.23
+   },
+   "rotation_y_deg": -173.1,
+   "scale": 1.34,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 823.69,
+    "y": 1212.7741957585145,
+    "z": 2922.4
+   },
+   "rotation_y_deg": 248.1,
+   "scale": 0.84,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 765.55,
+    "y": 1214.0915968997708,
+    "z": 2927.8
+   },
+   "rotation_y_deg": 164.7,
+   "scale": 1.03,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 793.22,
+    "y": 1212.2,
+    "z": 2925.23
+   },
+   "rotation_y_deg": 319.3,
+   "scale": 1.33,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 832.73,
+    "y": 1211.3187296792655,
+    "z": 2891.05
+   },
+   "rotation_y_deg": 236.6,
+   "scale": 1.34,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 779.15,
+    "y": 1214.0075307419056,
+    "z": 2896.71
+   },
+   "rotation_y_deg": 276.6,
+   "scale": 1.13,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 824.02,
+    "y": 1215.7794753240719,
+    "z": 2861.58
+   },
+   "rotation_y_deg": 40.2,
+   "scale": 0.84,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 784.41,
+    "y": 1214.9623403706319,
+    "z": 2866.12
+   },
+   "rotation_y_deg": 94.8,
+   "scale": 1.07,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 825.67,
+    "y": 1212.8,
+    "z": 2861.39
+   },
+   "rotation_y_deg": -167.7,
+   "scale": 1.23,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 850.26,
+    "y": 1215.8613372296968,
+    "z": 2827.98
+   },
+   "rotation_y_deg": 65.9,
+   "scale": 1.33,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 750.32,
+    "y": 1215.9963395825282,
+    "z": 2840.16
+   },
+   "rotation_y_deg": 86.3,
+   "scale": 0.93,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 769.21,
+    "y": 1213.4,
+    "z": 2807.73
+   },
+   "rotation_y_deg": 313.3,
+   "scale": 1.69,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 834.39,
+    "y": 1212.5393930603693,
+    "z": 2769.23
+   },
+   "rotation_y_deg": 355.0,
+   "scale": 1.32,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 771.75,
+    "y": 1215.9337967325798,
+    "z": 2777.19
+   },
+   "rotation_y_deg": 114.3,
+   "scale": 0.85,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 819.96,
+    "y": 1213.7,
+    "z": 2771.06
+   },
+   "rotation_y_deg": 142.1,
+   "scale": 1.2,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 815.81,
+    "y": 1213.7,
+    "z": 2771.59
+   },
+   "rotation_y_deg": -173.1,
+   "scale": 1.59,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 838.85,
+    "y": 1213.1286269934237,
+    "z": 2738.54
+   },
+   "rotation_y_deg": 206.3,
+   "scale": 1.1,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 766.12,
+    "y": 1212.571134591069,
+    "z": 2747.63
+   },
+   "rotation_y_deg": 159.5,
+   "scale": 1.11,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 746.02,
+    "y": 1214.0,
+    "z": 2750.14
+   },
+   "rotation_y_deg": 216.3,
+   "scale": 0.61,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 835.59,
+    "y": 1216.334824502344,
+    "z": 2708.99
+   },
+   "rotation_y_deg": 140.7,
+   "scale": 1.35,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 798.42,
+    "y": 1213.981129021259,
+    "z": 2683.39
+   },
+   "rotation_y_deg": 214.5,
+   "scale": 1.2,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 728.3,
+    "y": 1213.3938125024995,
+    "z": 2691.26
+   },
+   "rotation_y_deg": 356.6,
+   "scale": 1.05,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 803.8,
+    "y": 1214.6,
+    "z": 2682.79
+   },
+   "rotation_y_deg": 50.9,
+   "scale": 1.06,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 800.34,
+    "y": 1214.6,
+    "z": 2683.18
+   },
+   "rotation_y_deg": -182.4,
+   "scale": 1.41,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 730.46,
+    "y": 1214.5491339306795,
+    "z": 2660.39
+   },
+   "rotation_y_deg": 78.5,
+   "scale": 0.89,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 746.22,
+    "y": 1214.9,
+    "z": 2658.78
+   },
+   "rotation_y_deg": 213.8,
+   "scale": 0.99,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 796.24,
+    "y": 1217.656219410588,
+    "z": 2623.82
+   },
+   "rotation_y_deg": 336.8,
+   "scale": 1.16,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 737.22,
+    "y": 1216.4342970742384,
+    "z": 2629.1
+   },
+   "rotation_y_deg": 26.7,
+   "scale": 1.33,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 792.95,
+    "y": 1215.2,
+    "z": 2624.12
+   },
+   "rotation_y_deg": 191.0,
+   "scale": 1.93,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 791.19,
+    "y": 1218.4337902528712,
+    "z": 2594.48
+   },
+   "rotation_y_deg": 320.4,
+   "scale": 1.08,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 790.25,
+    "y": 1215.5,
+    "z": 2594.55
+   },
+   "rotation_y_deg": -171.6,
+   "scale": 1.26,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 782.47,
+    "y": 1217.2405060309368,
+    "z": 2565.3
+   },
+   "rotation_y_deg": 25.9,
+   "scale": 1.03,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 737.73,
+    "y": 1215.279796183848,
+    "z": 2537.39
+   },
+   "rotation_y_deg": 234.4,
+   "scale": 1.17,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 803.03,
+    "y": 1216.1,
+    "z": 2534.71
+   },
+   "rotation_y_deg": 295.2,
+   "scale": 1.06,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 808.92,
+    "y": 1218.3420589610098,
+    "z": 2505.23
+   },
+   "rotation_y_deg": 270.7,
+   "scale": 0.94,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 713.33,
+    "y": 1215.5793842429514,
+    "z": 2507.47
+   },
+   "rotation_y_deg": 338.0,
+   "scale": 1.08,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 787.16,
+    "y": 1216.4,
+    "z": 2505.74
+   },
+   "rotation_y_deg": -179.6,
+   "scale": 1.44,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 729.94,
+    "y": 1216.2990940970349,
+    "z": 2476.46
+   },
+   "rotation_y_deg": 319.2,
+   "scale": 0.92,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 749.46,
+    "y": 1216.7,
+    "z": 2476.35
+   },
+   "rotation_y_deg": 151.3,
+   "scale": 0.92,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 805.16,
+    "y": 1217.067107662588,
+    "z": 2446.78
+   },
+   "rotation_y_deg": 144.0,
+   "scale": 0.96,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 748.72,
+    "y": 1217.0,
+    "z": 2446.08
+   },
+   "rotation_y_deg": 293.3,
+   "scale": 1.11,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 786.31,
+    "y": 1217.3,
+    "z": 2416.89
+   },
+   "rotation_y_deg": 186.6,
+   "scale": 1.56,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 799.83,
+    "y": 1220.4445397966006,
+    "z": 2387.81
+   },
+   "rotation_y_deg": 65.1,
+   "scale": 0.82,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 786.88,
+    "y": 1217.6,
+    "z": 2387.23
+   },
+   "rotation_y_deg": 183.0,
+   "scale": 1.02,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 734.56,
+    "y": 1217.9,
+    "z": 2354.43
+   },
+   "rotation_y_deg": 155.9,
+   "scale": 1.9,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "ridge_run"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 790.31,
+    "y": 1205.2,
+    "z": 2267.36
+   },
+   "rotation_y_deg": 338.4,
+   "scale": 1.97,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "steep_descent_1"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 790.53,
+    "y": 1176.4,
+    "z": 2086.02
+   },
+   "rotation_y_deg": 345.9,
+   "scale": 0.67,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "steep_descent_1"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 801.6,
+    "y": 1171.0071497288022,
+    "z": 2055.13
+   },
+   "rotation_y_deg": 76.7,
+   "scale": 1.12,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "steep_descent_1"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 732.5,
+    "y": 1171.8090270404482,
+    "z": 2058.72
+   },
+   "rotation_y_deg": 154.3,
+   "scale": 1.34,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "steep_descent_1"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 723.65,
+    "y": 1152.4,
+    "z": 1941.74
+   },
+   "rotation_y_deg": 267.8,
+   "scale": 2.17,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "steep_descent_1"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 743.95,
+    "y": 1147.6821325909614,
+    "z": 1909.33
+   },
+   "rotation_y_deg": 117.0,
+   "scale": 0.87,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "steep_descent_1"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 780.97,
+    "y": 1132.2130209212985,
+    "z": 1812.91
+   },
+   "rotation_y_deg": 129.3,
+   "scale": 1.19,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "steep_descent_1"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 696.02,
+    "y": 1135.4392460334434,
+    "z": 1826.06
+   },
+   "rotation_y_deg": 193.2,
+   "scale": 1.03,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "steep_descent_1"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 713.81,
+    "y": 1125.2276451876362,
+    "z": 1762.61
+   },
+   "rotation_y_deg": 318.4,
+   "scale": 0.86,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "steep_descent_1"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 763.36,
+    "y": 1123.6,
+    "z": 1754.89
+   },
+   "rotation_y_deg": 184.6,
+   "scale": 1.02,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "steep_descent_1"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 751.67,
+    "y": 1118.8,
+    "z": 1726.43
+   },
+   "rotation_y_deg": 330.0,
+   "scale": 1.34,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "steep_descent_1"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 697.96,
+    "y": 1095.3341433915095,
+    "z": 1582.0
+   },
+   "rotation_y_deg": 330.6,
+   "scale": 1.38,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "steep_descent_1"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 725.69,
+    "y": 1090.0,
+    "z": 1549.52
+   },
+   "rotation_y_deg": 33.5,
+   "scale": 2.14,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "steep_descent_1"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 671.94,
+    "y": 1078.9356696843295,
+    "z": 1492.18
+   },
+   "rotation_y_deg": 311.6,
+   "scale": 0.82,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "steep_descent_1"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 737.63,
+    "y": 1070.3330934030141,
+    "z": 1430.56
+   },
+   "rotation_y_deg": 36.7,
+   "scale": 1.31,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "steep_descent_1"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 658.18,
+    "y": 1073.1137995855568,
+    "z": 1431.04
+   },
+   "rotation_y_deg": 325.0,
+   "scale": 1.37,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "steep_descent_1"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 741.57,
+    "y": 1061.2,
+    "z": 1371.6
+   },
+   "rotation_y_deg": 245.3,
+   "scale": 2.11,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "steep_descent_1"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 660.4,
+    "y": 1056.044903125985,
+    "z": 1339.01
+   },
+   "rotation_y_deg": 288.4,
+   "scale": 0.87,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "steep_descent_1"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 752.15,
+    "y": 1053.7788009177434,
+    "z": 1312.79
+   },
+   "rotation_y_deg": 24.3,
+   "scale": 0.93,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "steep_descent_1"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 660.0,
+    "y": 1051.0975611048075,
+    "z": 1308.5
+   },
+   "rotation_y_deg": 332.6,
+   "scale": 0.99,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "steep_descent_1"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 755.99,
+    "y": 1048.1387746925213,
+    "z": 1283.28
+   },
+   "rotation_y_deg": 15.3,
+   "scale": 1.18,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "steep_descent_1"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 751.92,
+    "y": 1039.3817597996044,
+    "z": 1223.2
+   },
+   "rotation_y_deg": 174.6,
+   "scale": 1.03,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "steep_descent_1"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 689.82,
+    "y": 1035.8024514118433,
+    "z": 1219.46
+   },
+   "rotation_y_deg": 63.6,
+   "scale": 0.93,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "steep_descent_1"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 743.29,
+    "y": 1037.2,
+    "z": 1222.68
+   },
+   "rotation_y_deg": 75.4,
+   "scale": 0.66,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "steep_descent_1"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 685.49,
+    "y": 1033.6,
+    "z": 1159.1
+   },
+   "rotation_y_deg": 46.2,
+   "scale": 1.37,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "river_valley"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 759.64,
+    "y": 1032.6705932711677,
+    "z": 1103.45
+   },
+   "rotation_y_deg": 127.5,
+   "scale": 0.84,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "river_valley"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 682.46,
+    "y": 1034.0111003137442,
+    "z": 1098.81
+   },
+   "rotation_y_deg": 166.0,
+   "scale": 0.82,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "river_valley"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 701.64,
+    "y": 1033.0,
+    "z": 1099.96
+   },
+   "rotation_y_deg": 192.5,
+   "scale": 0.96,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "river_valley"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 754.35,
+    "y": 1033.839453337057,
+    "z": 982.92
+   },
+   "rotation_y_deg": 45.8,
+   "scale": 0.95,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "river_valley"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 674.95,
+    "y": 1031.250210010604,
+    "z": 978.15
+   },
+   "rotation_y_deg": 196.2,
+   "scale": 0.89,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "river_valley"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 746.99,
+    "y": 1031.5,
+    "z": 952.42
+   },
+   "rotation_y_deg": 169.3,
+   "scale": 1.25,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "river_valley"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 747.39,
+    "y": 1030.9,
+    "z": 892.34
+   },
+   "rotation_y_deg": 350.0,
+   "scale": 1.04,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "river_valley"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 777.76,
+    "y": 1029.6404462176663,
+    "z": 864.1
+   },
+   "rotation_y_deg": 180.8,
+   "scale": 1.13,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "river_valley"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 702.37,
+    "y": 1029.9275093102387,
+    "z": 859.57
+   },
+   "rotation_y_deg": 329.8,
+   "scale": 1.24,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "river_valley"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 791.18,
+    "y": 1031.4814003843437,
+    "z": 834.85
+   },
+   "rotation_y_deg": 219.9,
+   "scale": 1.08,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "river_valley"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 752.2,
+    "y": 1030.0,
+    "z": 802.46
+   },
+   "rotation_y_deg": 127.5,
+   "scale": 1.89,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "river_valley"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 759.59,
+    "y": 1029.1,
+    "z": 712.73
+   },
+   "rotation_y_deg": 48.7,
+   "scale": 1.16,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "river_valley"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 777.1,
+    "y": 1030.666148684969,
+    "z": 683.74
+   },
+   "rotation_y_deg": 124.7,
+   "scale": 1.31,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "river_valley"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 721.57,
+    "y": 1028.346672618181,
+    "z": 680.4
+   },
+   "rotation_y_deg": 302.3,
+   "scale": 0.94,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "river_valley"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 724.04,
+    "y": 1028.5,
+    "z": 650.5
+   },
+   "rotation_y_deg": 298.0,
+   "scale": 1.32,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "river_valley"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 798.88,
+    "y": 1029.1769238335958,
+    "z": 624.94
+   },
+   "rotation_y_deg": 13.8,
+   "scale": 0.98,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "river_valley"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 720.66,
+    "y": 1028.0,
+    "z": 590.19
+   },
+   "rotation_y_deg": 186.7,
+   "scale": 0.85,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "river_crossing"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 721.7,
+    "y": 1028.0,
+    "z": 500.1
+   },
+   "rotation_y_deg": 229.4,
+   "scale": 0.84,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "river_crossing"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 741.44,
+    "y": 1028.2,
+    "z": 441.17
+   },
+   "rotation_y_deg": 0.4,
+   "scale": 0.82,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "village_road"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 796.32,
+    "y": 1031.2,
+    "z": 293.07
+   },
+   "rotation_y_deg": 281.1,
+   "scale": 1.63,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "village_road"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 801.0,
+    "y": 1033.0,
+    "z": 201.55
+   },
+   "rotation_y_deg": 320.7,
+   "scale": 1.16,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "village_road"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 730.24,
+    "y": 1033.6,
+    "z": 174.21
+   },
+   "rotation_y_deg": 149.6,
+   "scale": 1.24,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "village_road"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 741.96,
+    "y": 1035.4,
+    "z": 84.53
+   },
+   "rotation_y_deg": 11.4,
+   "scale": 1.9,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "village_road"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 742.85,
+    "y": 1036.0,
+    "z": 54.52
+   },
+   "rotation_y_deg": 188.8,
+   "scale": 1.86,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "village_road"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 704.54,
+    "y": 1038.4,
+    "z": -60.43
+   },
+   "rotation_y_deg": 121.6,
+   "scale": 1.72,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "village_road"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 660.24,
+    "y": 1051.5,
+    "z": -389.96
+   },
+   "rotation_y_deg": 318.3,
+   "scale": 1.11,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "second_climb"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 651.35,
+    "y": 1061.5328088570407,
+    "z": -448.76
+   },
+   "rotation_y_deg": 290.8,
+   "scale": 1.27,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "second_climb"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 669.3,
+    "y": 1076.400107437756,
+    "z": -540.39
+   },
+   "rotation_y_deg": 36.4,
+   "scale": 1.25,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "second_climb"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 623.78,
+    "y": 1083.38393216246,
+    "z": -592.81
+   },
+   "rotation_y_deg": 242.2,
+   "scale": 1.3,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "second_climb"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 685.4,
+    "y": 1096.2353634233193,
+    "z": -696.59
+   },
+   "rotation_y_deg": 112.1,
+   "scale": 1.24,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "second_climb"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 620.32,
+    "y": 1099.2691464912996,
+    "z": -681.56
+   },
+   "rotation_y_deg": 176.2,
+   "scale": 0.97,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "second_climb"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 677.52,
+    "y": 1104.3588323969807,
+    "z": -757.49
+   },
+   "rotation_y_deg": 176.9,
+   "scale": 0.94,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "second_climb"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 615.93,
+    "y": 1107.0231172710917,
+    "z": -741.31
+   },
+   "rotation_y_deg": 271.2,
+   "scale": 1.17,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "second_climb"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 618.04,
+    "y": 1132.5,
+    "z": -927.97
+   },
+   "rotation_y_deg": 248.2,
+   "scale": 0.79,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "second_climb"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 543.68,
+    "y": 1150.5,
+    "z": -1033.25
+   },
+   "rotation_y_deg": 262.4,
+   "scale": 2.04,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "second_climb"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 568.65,
+    "y": 1168.5468361598703,
+    "z": -1160.33
+   },
+   "rotation_y_deg": 11.2,
+   "scale": 0.89,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "second_climb"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 508.01,
+    "y": 1171.4303875936184,
+    "z": -1150.44
+   },
+   "rotation_y_deg": 118.9,
+   "scale": 0.84,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "second_climb"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 549.16,
+    "y": 1189.3219296269208,
+    "z": -1277.16
+   },
+   "rotation_y_deg": 244.6,
+   "scale": 1.2,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "second_climb"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 507.39,
+    "y": 1188.6333752722583,
+    "z": -1273.28
+   },
+   "rotation_y_deg": 341.6,
+   "scale": 1.18,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "second_climb"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 557.34,
+    "y": 1190.0518711232505,
+    "z": -1307.58
+   },
+   "rotation_y_deg": 322.9,
+   "scale": 1.08,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "second_climb"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 556.77,
+    "y": 1196.5168617654012,
+    "z": -1337.21
+   },
+   "rotation_y_deg": 87.9,
+   "scale": 1.37,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "second_climb"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 507.93,
+    "y": 1197.1190865878893,
+    "z": -1334.01
+   },
+   "rotation_y_deg": 300.9,
+   "scale": 1.19,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "second_climb"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 558.83,
+    "y": 1204.7825145084025,
+    "z": -1396.83
+   },
+   "rotation_y_deg": 352.8,
+   "scale": 0.95,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "second_climb"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 467.76,
+    "y": 1203.5170503981303,
+    "z": -1392.36
+   },
+   "rotation_y_deg": 37.2,
+   "scale": 1.04,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "second_climb"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 477.02,
+    "y": 1220.4408194269276,
+    "z": -1483.14
+   },
+   "rotation_y_deg": 71.3,
+   "scale": 0.98,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "second_climb"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 536.55,
+    "y": 1223.7830297168516,
+    "z": -1515.86
+   },
+   "rotation_y_deg": 79.3,
+   "scale": 1.13,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "second_climb"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 498.93,
+    "y": 1224.4618541433322,
+    "z": -1514.05
+   },
+   "rotation_y_deg": 104.4,
+   "scale": 0.81,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "second_climb"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 525.68,
+    "y": 1222.5,
+    "z": -1515.33
+   },
+   "rotation_y_deg": 343.6,
+   "scale": 0.82,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "second_climb"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 530.37,
+    "y": 1229.4029500687852,
+    "z": -1545.71
+   },
+   "rotation_y_deg": 148.6,
+   "scale": 1.32,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "second_climb"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 481.34,
+    "y": 1227.0,
+    "z": -1543.01
+   },
+   "rotation_y_deg": 316.9,
+   "scale": 0.69,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "second_climb"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 524.69,
+    "y": 1236.1672581286796,
+    "z": -1605.84
+   },
+   "rotation_y_deg": 130.5,
+   "scale": 1.17,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "second_climb"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 453.53,
+    "y": 1241.1684500909691,
+    "z": -1629.65
+   },
+   "rotation_y_deg": 247.1,
+   "scale": 1.4,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "second_climb"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 534.15,
+    "y": 1256.3788354699393,
+    "z": -1764.86
+   },
+   "rotation_y_deg": 62.1,
+   "scale": 1.07,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 453.24,
+    "y": 1257.0021923159277,
+    "z": -1743.49
+   },
+   "rotation_y_deg": 160.7,
+   "scale": 1.18,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 515.04,
+    "y": 1257.0,
+    "z": -1759.81
+   },
+   "rotation_y_deg": 147.9,
+   "scale": 1.77,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 508.49,
+    "y": 1260.0,
+    "z": -1789.11
+   },
+   "rotation_y_deg": -160.4,
+   "scale": 1.12,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 496.82,
+    "y": 1266.0,
+    "z": -1848.09
+   },
+   "rotation_y_deg": 100.0,
+   "scale": 1.72,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 477.07,
+    "y": 1269.0,
+    "z": -1873.9
+   },
+   "rotation_y_deg": 301.7,
+   "scale": 1.6,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 482.21,
+    "y": 1269.0,
+    "z": -1875.26
+   },
+   "rotation_y_deg": -173.6,
+   "scale": 1.27,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 484.58,
+    "y": 1272.0,
+    "z": -1906.92
+   },
+   "rotation_y_deg": 147.5,
+   "scale": 0.9,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 447.07,
+    "y": 1278.0,
+    "z": -1959.07
+   },
+   "rotation_y_deg": 132.8,
+   "scale": 1.7,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 458.11,
+    "y": 1278.0,
+    "z": -1961.99
+   },
+   "rotation_y_deg": -157.5,
+   "scale": 1.26,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 417.95,
+    "y": 1281.0,
+    "z": -1983.05
+   },
+   "rotation_y_deg": 280.6,
+   "scale": 1.04,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 409.47,
+    "y": 1284.0,
+    "z": -2028.83
+   },
+   "rotation_y_deg": 222.8,
+   "scale": 1.53,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 467.32,
+    "y": 1286.8237366668213,
+    "z": -2073.41
+   },
+   "rotation_y_deg": 181.3,
+   "scale": 0.9,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 453.85,
+    "y": 1287.0,
+    "z": -2004.92
+   },
+   "rotation_y_deg": 80.3,
+   "scale": 1.39,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 538.9,
+    "y": 1293.7298964395934,
+    "z": -2007.18
+   },
+   "rotation_y_deg": 295.0,
+   "scale": 1.02,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 526.77,
+    "y": 1293.0,
+    "z": -1999.89
+   },
+   "rotation_y_deg": 42.5,
+   "scale": 1.72,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 530.44,
+    "y": 1296.0,
+    "z": -1967.09
+   },
+   "rotation_y_deg": 235.4,
+   "scale": 1.05,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 490.39,
+    "y": 1296.0,
+    "z": -1943.0
+   },
+   "rotation_y_deg": 35.0,
+   "scale": 0.97,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 501.65,
+    "y": 1299.0,
+    "z": -1914.78
+   },
+   "rotation_y_deg": 331.4,
+   "scale": 1.35,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 524.77,
+    "y": 1303.341646485751,
+    "z": -1893.66
+   },
+   "rotation_y_deg": 60.4,
+   "scale": 1.09,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 555.86,
+    "y": 1303.2257495415884,
+    "z": -1912.36
+   },
+   "rotation_y_deg": 316.7,
+   "scale": 0.84,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 520.97,
+    "y": 1302.0,
+    "z": -1891.37
+   },
+   "rotation_y_deg": 63.3,
+   "scale": 2.02,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 535.57,
+    "y": 1305.0,
+    "z": -1865.18
+   },
+   "rotation_y_deg": 34.5,
+   "scale": 1.44,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 657.58,
+    "y": 1314.0,
+    "z": -1855.3
+   },
+   "rotation_y_deg": 114.0,
+   "scale": 1.03,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 643.59,
+    "y": 1314.0,
+    "z": -1858.65
+   },
+   "rotation_y_deg": 174.6,
+   "scale": 1.59,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 653.66,
+    "y": 1317.0,
+    "z": -1902.78
+   },
+   "rotation_y_deg": 315.6,
+   "scale": 1.64,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 573.63,
+    "y": 1323.0,
+    "z": -1943.68
+   },
+   "rotation_y_deg": 254.3,
+   "scale": 1.71,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 626.93,
+    "y": 1323.0,
+    "z": -1957.77
+   },
+   "rotation_y_deg": -172.2,
+   "scale": 0.93,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 560.72,
+    "y": 1326.0,
+    "z": -1971.31
+   },
+   "rotation_y_deg": 235.2,
+   "scale": 1.49,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 608.87,
+    "y": 1328.678722992677,
+    "z": -2015.05
+   },
+   "rotation_y_deg": 3.7,
+   "scale": 1.32,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 573.97,
+    "y": 1329.2257561977278,
+    "z": -2005.83
+   },
+   "rotation_y_deg": 228.9,
+   "scale": 1.26,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 630.32,
+    "y": 1332.4096457188944,
+    "z": -2051.77
+   },
+   "rotation_y_deg": 31.3,
+   "scale": 1.22,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 528.91,
+    "y": 1333.32700235062,
+    "z": -2024.96
+   },
+   "rotation_y_deg": 82.4,
+   "scale": 1.17,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 600.29,
+    "y": 1332.0,
+    "z": -2043.83
+   },
+   "rotation_y_deg": -172.5,
+   "scale": 1.38,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 556.13,
+    "y": 1335.0,
+    "z": -2072.98
+   },
+   "rotation_y_deg": 12.8,
+   "scale": 1.68,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 603.05,
+    "y": 1338.0,
+    "z": -2057.0
+   },
+   "rotation_y_deg": 114.7,
+   "scale": 1.14,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 610.11,
+    "y": 1343.2647294311514,
+    "z": -2064.98
+   },
+   "rotation_y_deg": 234.9,
+   "scale": 0.83,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 642.7,
+    "y": 1339.9102171945415,
+    "z": -2096.47
+   },
+   "rotation_y_deg": 125.9,
+   "scale": 0.96,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 595.53,
+    "y": 1341.0,
+    "z": -2050.89
+   },
+   "rotation_y_deg": 80.9,
+   "scale": 1.8,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 605.61,
+    "y": 1341.0,
+    "z": -2060.63
+   },
+   "rotation_y_deg": 45.8,
+   "scale": 1.46,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 666.87,
+    "y": 1347.0,
+    "z": -2034.17
+   },
+   "rotation_y_deg": 254.5,
+   "scale": 0.62,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 651.39,
+    "y": 1350.0,
+    "z": -1989.85
+   },
+   "rotation_y_deg": 247.0,
+   "scale": 1.25,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 650.26,
+    "y": 1350.0,
+    "z": -1989.17
+   },
+   "rotation_y_deg": 40.2,
+   "scale": 1.43,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 654.87,
+    "y": 1354.242302581804,
+    "z": -1956.95
+   },
+   "rotation_y_deg": 8.2,
+   "scale": 0.85,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 709.8,
+    "y": 1352.727739822289,
+    "z": -1989.96
+   },
+   "rotation_y_deg": 229.8,
+   "scale": 0.98,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 657.25,
+    "y": 1353.0,
+    "z": -1958.38
+   },
+   "rotation_y_deg": 160.1,
+   "scale": 1.71,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 731.63,
+    "y": 1357.0951188078423,
+    "z": -1968.08
+   },
+   "rotation_y_deg": 220.4,
+   "scale": 1.18,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 675.72,
+    "y": 1356.0,
+    "z": -1934.48
+   },
+   "rotation_y_deg": 357.7,
+   "scale": 1.5,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 697.52,
+    "y": 1359.0,
+    "z": -1910.95
+   },
+   "rotation_y_deg": 27.8,
+   "scale": 1.04,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 744.31,
+    "y": 1362.0,
+    "z": -1925.54
+   },
+   "rotation_y_deg": 157.8,
+   "scale": 1.9,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 794.2,
+    "y": 1368.0,
+    "z": -1951.67
+   },
+   "rotation_y_deg": -170.5,
+   "scale": 1.27,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 737.35,
+    "y": 1371.0,
+    "z": -1969.17
+   },
+   "rotation_y_deg": 54.4,
+   "scale": 1.04,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 737.54,
+    "y": 1374.0,
+    "z": -2000.24
+   },
+   "rotation_y_deg": 41.3,
+   "scale": 1.95,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 767.2,
+    "y": 1377.0,
+    "z": -2039.12
+   },
+   "rotation_y_deg": -169.0,
+   "scale": 1.37,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 759.97,
+    "y": 1380.0,
+    "z": -2068.23
+   },
+   "rotation_y_deg": 349.6,
+   "scale": 1.4,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 782.87,
+    "y": 1383.4815599102567,
+    "z": -2105.31
+   },
+   "rotation_y_deg": 26.9,
+   "scale": 0.92,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 700.23,
+    "y": 1383.0,
+    "z": -2083.47
+   },
+   "rotation_y_deg": 48.8,
+   "scale": 2.03,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 751.68,
+    "y": 1386.0,
+    "z": -2121.84
+   },
+   "rotation_y_deg": -184.3,
+   "scale": 1.13,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 749.5,
+    "y": 1391.9323072825705,
+    "z": -2135.01
+   },
+   "rotation_y_deg": 317.3,
+   "scale": 1.31,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 701.92,
+    "y": 1390.1821754034388,
+    "z": -2180.61
+   },
+   "rotation_y_deg": 154.9,
+   "scale": 0.98,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 725.15,
+    "y": 1389.0,
+    "z": -2158.35
+   },
+   "rotation_y_deg": 155.3,
+   "scale": 1.29,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "hairpin_stack_2"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 741.83,
+    "y": 1389.6,
+    "z": -2183.87
+   },
+   "rotation_y_deg": 204.3,
+   "scale": 0.95,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "summit_cliff_pass"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 793.48,
+    "y": 1390.2,
+    "z": -2176.14
+   },
+   "rotation_y_deg": 138.5,
+   "scale": 1.11,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "summit_cliff_pass"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 835.53,
+    "y": 1392.8150370034512,
+    "z": -2219.48
+   },
+   "rotation_y_deg": 42.3,
+   "scale": 0.88,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "summit_cliff_pass"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 854.03,
+    "y": 1394.3774240543942,
+    "z": -2243.56
+   },
+   "rotation_y_deg": 344.3,
+   "scale": 1.31,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "summit_cliff_pass"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 855.78,
+    "y": 1392.0,
+    "z": -2242.0
+   },
+   "rotation_y_deg": 135.5,
+   "scale": 1.04,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "summit_cliff_pass"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 895.24,
+    "y": 1393.2,
+    "z": -2288.07
+   },
+   "rotation_y_deg": 351.7,
+   "scale": 1.85,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "summit_cliff_pass"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 919.74,
+    "y": 1393.8,
+    "z": -2307.31
+   },
+   "rotation_y_deg": 38.2,
+   "scale": 2.03,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "summit_cliff_pass"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 916.71,
+    "y": 1393.8,
+    "z": -2309.77
+   },
+   "rotation_y_deg": 132.9,
+   "scale": 1.25,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "summit_cliff_pass"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 923.67,
+    "y": 1395.0,
+    "z": -2380.75
+   },
+   "rotation_y_deg": 61.7,
+   "scale": 1.97,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "summit_cliff_pass"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 969.89,
+    "y": 1395.6,
+    "z": -2383.97
+   },
+   "rotation_y_deg": 141.8,
+   "scale": 1.18,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "summit_cliff_pass"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 1020.84,
+    "y": 1397.0091194173192,
+    "z": -2422.78
+   },
+   "rotation_y_deg": 333.9,
+   "scale": 1.18,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "summit_cliff_pass"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 971.41,
+    "y": 1398.2793632990108,
+    "z": -2456.27
+   },
+   "rotation_y_deg": 26.0,
+   "scale": 1.39,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "summit_cliff_pass"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 998.97,
+    "y": 1396.8,
+    "z": -2437.6
+   },
+   "rotation_y_deg": 297.8,
+   "scale": 2.05,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "summit_cliff_pass"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 1029.78,
+    "y": 1397.4,
+    "z": -2453.49
+   },
+   "rotation_y_deg": 239.5,
+   "scale": 1.9,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "summit_cliff_pass"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 1024.03,
+    "y": 1397.4,
+    "z": -2457.27
+   },
+   "rotation_y_deg": 152.0,
+   "scale": 1.37,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "summit_cliff_pass"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 997.11,
+    "y": 1398.0,
+    "z": -2510.48
+   },
+   "rotation_y_deg": 211.3,
+   "scale": 1.9,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "summit_cliff_pass"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 1014.15,
+    "y": 1399.084655531261,
+    "z": -2534.91
+   },
+   "rotation_y_deg": 265.9,
+   "scale": 0.8,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "summit_cliff_pass"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 1058.88,
+    "y": 1398.6,
+    "z": -2506.86
+   },
+   "rotation_y_deg": 183.8,
+   "scale": 1.39,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "summit_cliff_pass"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 1072.56,
+    "y": 1399.2,
+    "z": -2533.88
+   },
+   "rotation_y_deg": 41.8,
+   "scale": 1.51,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "summit_cliff_pass"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 1069.69,
+    "y": 1399.2,
+    "z": -2535.66
+   },
+   "rotation_y_deg": 144.9,
+   "scale": 1.09,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "summit_cliff_pass"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 1093.82,
+    "y": 1399.8,
+    "z": -2556.16
+   },
+   "rotation_y_deg": 303.1,
+   "scale": 1.1,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "summit_cliff_pass"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 1117.13,
+    "y": 1402.9514836306219,
+    "z": -2612.23
+   },
+   "rotation_y_deg": 186.6,
+   "scale": 1.36,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "summit_cliff_pass"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 1067.06,
+    "y": 1402.567358321198,
+    "z": -2642.94
+   },
+   "rotation_y_deg": 162.8,
+   "scale": 0.83,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "summit_cliff_pass"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 1089.66,
+    "y": 1401.0,
+    "z": -2629.08
+   },
+   "rotation_y_deg": 250.4,
+   "scale": 2.01,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "summit_cliff_pass"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 1116.63,
+    "y": 1401.0,
+    "z": -2612.53
+   },
+   "rotation_y_deg": 153.0,
+   "scale": 1.0,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "summit_cliff_pass"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 1146.84,
+    "y": 1401.6,
+    "z": -2628.98
+   },
+   "rotation_y_deg": 51.3,
+   "scale": 1.32,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "summit_cliff_pass"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 1189.92,
+    "y": 1402.184762915975,
+    "z": -2671.76
+   },
+   "rotation_y_deg": 247.2,
+   "scale": 1.18,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "summit_cliff_pass"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 1119.74,
+    "y": 1403.652333461147,
+    "z": -2717.04
+   },
+   "rotation_y_deg": 61.3,
+   "scale": 1.22,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "summit_cliff_pass"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 1158.23,
+    "y": 1402.8,
+    "z": -2692.21
+   },
+   "rotation_y_deg": 111.7,
+   "scale": 1.03,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "summit_cliff_pass"
+  },
+  {
+   "prefab": "cliff_chunk_lowpoly",
+   "position": {
+    "x": 1166.43,
+    "y": 1402.8,
+    "z": -2686.92
+   },
+   "rotation_y_deg": 143.3,
+   "scale": 1.43,
+   "collider": "mesh_simple",
+   "category": "cliff",
+   "segment": "summit_cliff_pass"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 1134.93,
+    "y": 1398.8333077478642,
+    "z": -2748.21
+   },
+   "rotation_y_deg": 134.5,
+   "scale": 1.36,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "final_descent"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 1172.29,
+    "y": 1391.2069796509074,
+    "z": -2789.12
+   },
+   "rotation_y_deg": 158.0,
+   "scale": 1.37,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "final_descent"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 1138.24,
+    "y": 1391.2939214040225,
+    "z": -2780.12
+   },
+   "rotation_y_deg": 232.7,
+   "scale": 1.0,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "final_descent"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 1177.09,
+    "y": 1392.6,
+    "z": -2790.39
+   },
+   "rotation_y_deg": 259.7,
+   "scale": 0.79,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "final_descent"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 1106.57,
+    "y": 1387.0576702809408,
+    "z": -2833.8
+   },
+   "rotation_y_deg": 176.2,
+   "scale": 1.38,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "final_descent"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 1102.22,
+    "y": 1384.8,
+    "z": -2832.65
+   },
+   "rotation_y_deg": 350.8,
+   "scale": 0.68,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "final_descent"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 1085.49,
+    "y": 1376.4913059921607,
+    "z": -2890.29
+   },
+   "rotation_y_deg": 128.8,
+   "scale": 1.05,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "final_descent"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 1147.01,
+    "y": 1373.0025897723258,
+    "z": -2937.61
+   },
+   "rotation_y_deg": 134.6,
+   "scale": 1.39,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "final_descent"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 1087.0,
+    "y": 1375.3304468806111,
+    "z": -2921.71
+   },
+   "rotation_y_deg": 172.8,
+   "scale": 1.36,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "final_descent"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 1127.25,
+    "y": 1361.4,
+    "z": -2990.4
+   },
+   "rotation_y_deg": 277.3,
+   "scale": 2.07,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "final_descent"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 1151.87,
+    "y": 1349.7,
+    "z": -2928.53
+   },
+   "rotation_y_deg": 157.6,
+   "scale": 1.84,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "final_descent"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 1152.41,
+    "y": 1346.9115694094564,
+    "z": -2893.85
+   },
+   "rotation_y_deg": 243.2,
+   "scale": 1.39,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "final_descent"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 1230.42,
+    "y": 1334.1,
+    "z": -2834.57
+   },
+   "rotation_y_deg": 128.1,
+   "scale": 2.01,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "final_descent"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 1267.31,
+    "y": 1322.4,
+    "z": -2860.29
+   },
+   "rotation_y_deg": 346.0,
+   "scale": 2.0,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "final_descent"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 1237.95,
+    "y": 1319.3392841071147,
+    "z": -2881.77
+   },
+   "rotation_y_deg": 227.5,
+   "scale": 0.89,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "final_descent"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 1244.63,
+    "y": 1312.3691142653854,
+    "z": -2945.59
+   },
+   "rotation_y_deg": 152.6,
+   "scale": 0.8,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "final_descent"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 1215.24,
+    "y": 1302.639363298317,
+    "z": -2999.88
+   },
+   "rotation_y_deg": 122.1,
+   "scale": 0.81,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "final_descent"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 1337.17,
+    "y": 1283.4,
+    "z": -3024.97
+   },
+   "rotation_y_deg": 19.5,
+   "scale": 1.22,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "final_descent"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 1391.83,
+    "y": 1271.7328683719845,
+    "z": -2952.83
+   },
+   "rotation_y_deg": 282.0,
+   "scale": 0.84,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "final_descent"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 1398.4,
+    "y": 1257.5753788929042,
+    "z": -2917.82
+   },
+   "rotation_y_deg": 325.8,
+   "scale": 1.07,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "final_descent"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 1452.93,
+    "y": 1243.394610594379,
+    "z": -3013.88
+   },
+   "rotation_y_deg": 264.3,
+   "scale": 1.26,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "final_descent"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 1427.37,
+    "y": 1239.7948469445532,
+    "z": -3069.18
+   },
+   "rotation_y_deg": 354.2,
+   "scale": 1.12,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "finish_approach"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 1387.25,
+    "y": 1241.9382226278692,
+    "z": -3058.57
+   },
+   "rotation_y_deg": 0.4,
+   "scale": 0.97,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "finish_approach"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 1417.6,
+    "y": 1238.6687202769995,
+    "z": -3097.63
+   },
+   "rotation_y_deg": 333.7,
+   "scale": 1.29,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "finish_approach"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 1373.5,
+    "y": 1239.9831800585591,
+    "z": -3085.98
+   },
+   "rotation_y_deg": 323.5,
+   "scale": 1.21,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "finish_approach"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 1372.57,
+    "y": 1239.3,
+    "z": -3085.73
+   },
+   "rotation_y_deg": 301.6,
+   "scale": 0.75,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "finish_approach"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 1421.03,
+    "y": 1238.7,
+    "z": -3129.58
+   },
+   "rotation_y_deg": 331.2,
+   "scale": 2.01,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "finish_approach"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_B",
+   "position": {
+    "x": 1383.19,
+    "y": 1236.9,
+    "z": -3212.65
+   },
+   "rotation_y_deg": 36.5,
+   "scale": 0.9,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "finish_approach"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 1352.95,
+    "y": 1236.3,
+    "z": -3235.7
+   },
+   "rotation_y_deg": 144.8,
+   "scale": 0.88,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "finish_approach"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 1376.21,
+    "y": 1236.0546335715148,
+    "z": -3272.87
+   },
+   "rotation_y_deg": 4.1,
+   "scale": 1.35,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "finish_approach"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 1330.0,
+    "y": 1238.040945341639,
+    "z": -3260.66
+   },
+   "rotation_y_deg": 115.3,
+   "scale": 1.2,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "finish_approach"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 1366.66,
+    "y": 1231.9519167966012,
+    "z": -3425.49
+   },
+   "rotation_y_deg": 30.4,
+   "scale": 1.27,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "finish_approach"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 1301.4,
+    "y": 1232.6687483473318,
+    "z": -3408.25
+   },
+   "rotation_y_deg": 319.2,
+   "scale": 1.37,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "finish_approach"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 1281.34,
+    "y": 1230.9,
+    "z": -3496.03
+   },
+   "rotation_y_deg": 263.6,
+   "scale": 1.46,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "finish_approach"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 1255.6,
+    "y": 1232.6559844928668,
+    "z": -3551.3
+   },
+   "rotation_y_deg": 207.1,
+   "scale": 0.96,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "finish_approach"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 1292.7,
+    "y": 1229.7733633437056,
+    "z": -3685.23
+   },
+   "rotation_y_deg": 165.1,
+   "scale": 1.22,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "finish_yard"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 1232.85,
+    "y": 1230.887049896296,
+    "z": -3669.4
+   },
+   "rotation_y_deg": 203.7,
+   "scale": 1.35,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "finish_yard"
+  },
+  {
+   "prefab": "tree_pine_lowpoly",
+   "position": {
+    "x": 1284.85,
+    "y": 1230.6091938294333,
+    "z": -3745.2
+   },
+   "rotation_y_deg": 88.4,
+   "scale": 1.04,
+   "collider": "capsule",
+   "category": "tree",
+   "segment": "finish_yard"
+  },
+  {
+   "prefab": "rock_boulder_lowpoly_A",
+   "position": {
+    "x": 1214.36,
+    "y": 1229.5,
+    "z": -3726.57
+   },
+   "rotation_y_deg": 181.8,
+   "scale": 1.66,
+   "collider": "sphere",
+   "category": "rock",
+   "segment": "finish_yard"
+  },
+  {
+   "prefab": "village_hut_lowpoly_small",
+   "position": {
+    "x": 789.83,
+    "y": 1028.2,
+    "z": 444.08
+   },
+   "rotation_y_deg": 86.6,
+   "scale": 0.97,
+   "collider": "box",
+   "category": "village_building",
+   "segment": "village_road"
+  },
+  {
+   "prefab": "village_hut_lowpoly_small",
+   "position": {
+    "x": 746.75,
+    "y": 1030.6,
+    "z": 321.82
+   },
+   "rotation_y_deg": 88.1,
+   "scale": 1.02,
+   "collider": "box",
+   "category": "village_building",
+   "segment": "village_road"
+  },
+  {
+   "prefab": "village_hut_lowpoly_small",
+   "position": {
+    "x": 790.78,
+    "y": 1033.0,
+    "z": 201.85
+   },
+   "rotation_y_deg": -88.4,
+   "scale": 1.15,
+   "collider": "box",
+   "category": "village_building",
+   "segment": "village_road"
+  },
+  {
+   "prefab": "village_hut_lowpoly_small",
+   "position": {
+    "x": 734.33,
+    "y": 1035.4,
+    "z": 85.29
+   },
+   "rotation_y_deg": -264.4,
+   "scale": 1.14,
+   "collider": "box",
+   "category": "village_building",
+   "segment": "village_road"
+  },
+  {
+   "prefab": "village_hut_lowpoly",
+   "position": {
+    "x": 761.74,
+    "y": 1037.8,
+    "z": -38.78
+   },
+   "rotation_y_deg": -81.6,
+   "scale": 1.13,
+   "collider": "box",
+   "category": "village_building",
+   "segment": "village_road"
+  },
+  {
+   "prefab": "village_hut_lowpoly_small",
+   "position": {
+    "x": 705.24,
+    "y": 1040.2,
+    "z": -151.6
+   },
+   "rotation_y_deg": -261.3,
+   "scale": 1.01,
+   "collider": "box",
+   "category": "village_building",
+   "segment": "village_road"
+  },
+  {
+   "prefab": "village_hut_lowpoly_small",
+   "position": {
+    "x": 736.97,
+    "y": 1042.6,
+    "z": -276.81
+   },
+   "rotation_y_deg": -263.5,
+   "scale": 1.06,
+   "collider": "box",
+   "category": "village_building",
+   "segment": "village_road"
+  },
+  {
+   "prefab": "bridge_wood_lowpoly",
+   "position": {
+    "x": 756.15,
+    "y": 1027.8,
+    "z": 522.19
+   },
+   "rotation_y_deg": 176.6,
+   "scale": 1.0,
+   "collider": "box",
+   "category": "bridge",
+   "segment": "river_crossing",
+   "note": "Optional raised bridge. Default route drives through the shallow ford; place this prop only if you want a drivable plank bridge instead - align its deck height with the terrain ford depth."
+  },
+  {
+   "prefab": "checkpoint_arch_lowpoly",
+   "position": {
+    "x": 0.0,
+    "y": 850.0,
+    "z": 10.0
+   },
+   "rotation_y_deg": 0.0,
+   "scale": 1.0,
+   "collider": "box",
+   "category": "checkpoint_marker",
+   "checkpoint_id": "START"
+  },
+  {
+   "prefab": "checkpoint_arch_lowpoly",
+   "position": {
+    "x": 312.1766682646882,
+    "y": 1079.8999999999992,
+    "z": 3084.75096503377
+   },
+   "rotation_y_deg": 13.3,
+   "scale": 1.0,
+   "collider": "box",
+   "category": "checkpoint_marker",
+   "checkpoint_id": "CP1"
+  },
+  {
+   "prefab": "checkpoint_arch_lowpoly",
+   "position": {
+    "x": 738.9284569722064,
+    "y": 1125.2000000000103,
+    "z": 1768.8208083877773
+   },
+   "rotation_y_deg": -171.1,
+   "scale": 1.0,
+   "collider": "box",
+   "category": "checkpoint_marker",
+   "checkpoint_id": "CP2"
+  },
+  {
+   "prefab": "checkpoint_arch_lowpoly",
+   "position": {
+    "x": 755.4447679158312,
+    "y": 1036.2000000000228,
+    "z": 43.01620125664659
+   },
+   "rotation_y_deg": -173.2,
+   "scale": 1.0,
+   "collider": "box",
+   "category": "checkpoint_marker",
+   "checkpoint_id": "CP3"
+  },
+  {
+   "prefab": "checkpoint_arch_lowpoly",
+   "position": {
+    "x": 605.6164401336343,
+    "y": 1322.0000000000246,
+    "z": -1941.7970118953226
+   },
+   "rotation_y_deg": -165.2,
+   "scale": 1.0,
+   "collider": "box",
+   "category": "checkpoint_marker",
+   "checkpoint_id": "CP4"
+  },
+  {
+   "prefab": "checkpoint_arch_lowpoly",
+   "position": {
+    "x": 1294.2839336510729,
+    "y": 1321.1000000000306,
+    "z": -2875.9646872112457
+   },
+   "rotation_y_deg": -165.2,
+   "scale": 1.0,
+   "collider": "box",
+   "category": "checkpoint_marker",
+   "checkpoint_id": "CP5"
+  },
+  {
+   "prefab": "checkpoint_arch_lowpoly",
+   "position": {
+    "x": 1200.468688959851,
+    "y": 1229.500000000031,
+    "z": -3857.3681429522326
+   },
+   "rotation_y_deg": -165.2,
+   "scale": 1.0,
+   "collider": "box",
+   "category": "checkpoint_marker",
+   "checkpoint_id": "FINISH"
+  }
+ ]
+}

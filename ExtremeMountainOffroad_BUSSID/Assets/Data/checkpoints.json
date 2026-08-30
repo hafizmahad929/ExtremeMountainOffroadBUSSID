@@ -1,0 +1,80 @@
+{
+  "map_name": "Extreme Mountain Offroad",
+  "checkpoints": [
+    {
+      "id": "START",
+      "index": 0,
+      "position": {
+        "x": 0.0,
+        "y": 850.0,
+        "z": 10.0
+      },
+      "trigger_radius_m": 12.0
+    },
+    {
+      "id": "CP1",
+      "index": 310,
+      "segment": "cliffside_ledge",
+      "position": {
+        "x": 312.1766682646882,
+        "y": 1079.8999999999992,
+        "z": 3084.75096503377
+      },
+      "trigger_radius_m": 12.0
+    },
+    {
+      "id": "CP2",
+      "index": 632,
+      "segment": "steep_descent_1",
+      "position": {
+        "x": 738.9284569722064,
+        "y": 1125.2000000000103,
+        "z": 1768.8208083877773
+      },
+      "trigger_radius_m": 12.0
+    },
+    {
+      "id": "CP3",
+      "index": 805,
+      "segment": "village_road",
+      "position": {
+        "x": 755.4447679158312,
+        "y": 1036.2000000000228,
+        "z": 43.01620125664659
+      },
+      "trigger_radius_m": 12.0
+    },
+    {
+      "id": "CP4",
+      "index": 1052,
+      "segment": "hairpin_stack_2",
+      "position": {
+        "x": 605.6164401336343,
+        "y": 1322.0000000000246,
+        "z": -1941.7970118953226
+      },
+      "trigger_radius_m": 12.0
+    },
+    {
+      "id": "CP5",
+      "index": 1252,
+      "segment": "final_descent",
+      "position": {
+        "x": 1294.2839336510729,
+        "y": 1321.1000000000306,
+        "z": -2875.9646872112457
+      },
+      "trigger_radius_m": 12.0
+    },
+    {
+      "id": "FINISH",
+      "index": 1399,
+      "position": {
+        "x": 1200.468688959851,
+        "y": 1229.500000000031,
+        "z": -3857.3681429522326
+      },
+      "trigger_radius_m": 15.0
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+EXTREME MOUNTAIN OFFROAD - PROJECT STATUS
+===========================================
+Last verified: static file/reference audit (no Unity Editor available in
+that environment - see "How this was verified" at the bottom).
+
+------------------------------------------------------------------
+COMPLETED (present in this package, no further tooling needed)
+------------------------------------------------------------------
+- 14.0 km route with elevation profile, segments, hairpins, grades
+    Assets/Data/route_path.json, route_path.csv
+- Terrain heightmap matching the route (16-bit, 1025x1025, correct byte size)
+    Assets/Terrain/heightmap.raw, heightmap.png, terrain_config.json
+- 7 checkpoint definitions (START, CP1-CP5, FINISH), ordered and unique
+    Assets/Data/checkpoints.json
+- Scatter placement data for 468 objects (trees, rocks, cliffs, huts, bridge)
+    Assets/Data/scatter_objects.json
+- 8 low-poly meshes, each with a matching .mtl, cross-checked name-for-name
+    Assets/Meshes/*.obj, *.mtl
+- Material specification (10 materials: name, shader hint, base color)
+    Assets/Materials/materials_spec.json
+- All 6 Unity Editor C# scripts, written and statically cross-validated
+  against every JSON file and mesh they read (paths, field names, prefab
+  names, material names, collider types all verified to match):
+    CreateMaterials.cs, CreatePrefabs.cs, BuildMountainTerrain.cs,
+    PlaceRouteObjects.cs, GenerateCheckpoints.cs, BuildFullMap.cs
+  BuildFullMap.cs calls these in the correct dependency order:
+  Materials -> Prefabs -> Terrain -> Scatter Objects -> Checkpoints.
+- Runtime scripts (checkpoint trigger logic, map metadata holder)
+    Assets/Scripts/Runtime/*.cs
+- Python regeneration tools for every generated asset above
+    Tools/*.py
+- Route documentation images (elevation chart, top-down map)
+    Docs/*.png
+- Project documentation: README.md, BUILD_INSTRUCTIONS.md, QUICK_START.txt,
+  this file.
+
+------------------------------------------------------------------
+REQUIRES UNITY (cannot be done or verified outside the Unity Editor)
+------------------------------------------------------------------
+- Actually compiling and running the C# scripts above for the first time.
+  They have been checked line-by-line and cross-referenced against every
+  file/field they touch, but they have never been executed by a real
+  Unity compiler - do this first and read the Console output.
+- Importing the .obj meshes (happens automatically on first project open).
+- Generating ProjectSettings/ (happens automatically on first project open).
+- Running "Tools > Extreme Mountain Offroad > 0. BUILD FULL MAP", which
+  creates the actual .mat material assets, .prefab assets, the Terrain
+  GameObject, all 468 scattered GameObjects, and the 7 checkpoint trigger
+  volumes, then saves the .unity scene.
+- Painting the 3 terrain texture layers (dirt/rock/grass) by hand along
+  the route corridor - not automated, needs the Terrain paint tool.
+- Importing a BUSSID-compatible vehicle/player prefab and tagging it
+  "Player" so the checkpoint triggers fire.
+- Test-driving the route in Unity's Play mode before going any further.
+
+------------------------------------------------------------------
+REQUIRES BUSSID MOD TOOLS (a separate, proprietary toolset)
+------------------------------------------------------------------
+- Installing the official BUSSID Mod Tools / Mod Editor.
+- Pointing it at this Unity project/scene and configuring the map
+  manifest (name, ID, author - reference values are in
+  BUSSIDMapMetadata.cs on the MapMetadata GameObject).
+- Running its export/build command to actually produce a .bussidmod file.
+  NO .bussidmod file exists anywhere in this package - it can only be
+  produced by this step, which needs software this environment does not
+  have.
+- Confirming the current BUSSID checkpoint/finish API, if it differs from
+  the generic CheckpointTrigger.cs included here (adapt the tag check in
+  that script if so).
+
+------------------------------------------------------------------
+REQUIRES PHONE TESTING (a real Android device or compatible emulator)
+------------------------------------------------------------------
+- Installing the exported .bussidmod in an actual BUSSID installation.
+- Confirming the map loads without errors.
+- Confirming terrain and all scenery render correctly.
+- Confirming all 5 checkpoints + start + finish trigger correctly, in order.
+- Confirming frame rate is acceptable on a representative low/mid-range
+  Android device.
+- Confirming there's no fall-through-terrain or collider gaps, especially
+  at the hairpins and the river crossing.
+- Only after all of the above should this map be called "playable".
+
+------------------------------------------------------------------
+How this was verified
+------------------------------------------------------------------
+No Unity Editor, compiler, or BUSSID SDK is available in the environment
+that prepared this package, so "verified" here means: every file path,
+JSON field, mesh name, material name, and collider-type string referenced
+by the C# scripts was checked against what actually exists on disk and in
+the JSON data, by direct inspection and automated cross-referencing - not
+by compiling or running the scripts in Unity. Real compilation happens the
+first time you open this project in Unity; check the Console for any
+errors at that point, though none are expected given the checks performed.

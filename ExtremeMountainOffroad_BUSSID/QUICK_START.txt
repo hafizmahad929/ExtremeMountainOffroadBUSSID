@@ -1,0 +1,20 @@
+EXTREME MOUNTAIN OFFROAD - QUICK START
+=======================================
+
+1. Install Unity (version matching current BUSSID Mod Tools docs).
+2. Unity Hub > Open > select the "ExtremeMountainOffroad_BUSSID" folder.
+   (Unity imports the .obj meshes and generates ProjectSettings/ on its own.)
+3. In Unity: Tools > Extreme Mountain Offroad > 0. BUILD FULL MAP (all steps)
+   This one command creates the materials, creates the prefabs, builds the
+   terrain, scatters all 468 objects (trees/rocks/cliffs/huts/bridge), and
+   generates the 7 checkpoint triggers. Check the Console for the summary log.
+4. Paint the terrain textures (Terrain component > Paint Texture, using the
+   3 layer materials created in step 3 - see BUILD_INSTRUCTIONS.md step 6).
+5. Add a BUSSID vehicle/player prefab at the START checkpoint, tagged "Player".
+6. Press Play in the Editor and test-drive the full 14 km route.
+7. Use BUSSID Mod Tools' own export command to produce the .bussidmod file.
+8. Test the .bussidmod on an actual Android device/emulator before sharing it.
+
+Full detail for every step: BUILD_INSTRUCTIONS.md
+What's done vs. what still needs Unity/BUSSID/a phone: PROJECT_STATUS.txt
+Full honesty notice on what this package does and doesn't contain: README.md

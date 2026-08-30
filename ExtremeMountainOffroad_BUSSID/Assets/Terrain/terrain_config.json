@@ -1,0 +1,30 @@
+{
+  "heightmap_resolution": 1025,
+  "raw_format": "16-bit unsigned, little-endian, row-major, top-left origin",
+  "unity_terrain_size": {
+    "width_m": 1947.2,
+    "length_m": 7858.2,
+    "height_m": 833.0
+  },
+  "world_bounds": {
+    "min_x": -250.0,
+    "max_x": 1697.2,
+    "min_z": -4107.4,
+    "max_z": 3750.8,
+    "min_y": 790.0,
+    "max_y": 1623.0
+  },
+  "terrain_position_offset": {
+    "x": -250.0,
+    "y": 790.0,
+    "z": -4107.4
+  },
+  "import_instructions": [
+    "Unity: GameObject > 3D Object > Terrain",
+    "Set Terrain Width/Length/Height from unity_terrain_size above",
+    "Terrain Settings > Import Raw > select heightmap.raw",
+    "Byte Order: Windows (little-endian), Width/Height: 1025x1025, Bit Depth: 16 bit",
+    "Position the Terrain GameObject at terrain_position_offset",
+    "For low-poly mobile perf: set Pixel Error 15-25, Base Map Dist 400-600, disable tree/detail GPU instancing if unsupported on target devices"
+  ]
+}
